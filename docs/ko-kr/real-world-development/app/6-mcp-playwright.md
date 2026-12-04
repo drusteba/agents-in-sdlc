@@ -75,7 +75,7 @@ GitHub Copilot app에서 Playwright MCP 서버를 사용하여 실제 브라우�
 
 ## 리소스
 
-- [MCP란 무엇이며 왜 모두가 이야기할까요?][mcp-blog-post]
+- [MCP란 무엇이며 왜 화제가 되고 있습니까?][mcp-blog-post]
 - [Microsoft Playwright MCP Server][playwright-mcp-server]
 - [GitHub Copilot app에서 MCP 서버 구성][customize-app]
 
